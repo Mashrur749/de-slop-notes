@@ -1,0 +1,12 @@
+{
+  "lastQuery": "Write an appropriate README. I want to document all the aspects of de-slopping when I'm going about different projects here so that I can refer back to it to ensure if I'm doing the similar project for the next time I can refer back to them.\n\nSo create the readme, I'll be making this public so that others can benefit from it as well.",
+  "perAgentQuery": {},
+  "graftReads": 0,
+  "sourceReads": 0,
+  "savedTokens": 0,
+  "injectedPointers": [],
+  "nudges": 0,
+  "inputCostMicros": 636973,
+  "inputTokensBilled": 372520,
+  "lastBillingUuid": "e50a202c-cf54-42a9-9ed4-07cd0e11177c"
+}
